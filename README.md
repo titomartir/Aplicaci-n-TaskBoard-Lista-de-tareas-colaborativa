@@ -1,5 +1,7 @@
 # TaskBoard - Gestión de Tareas Moderna
 
+Nota Importante: La carpeta node_modules no esta en este repositorio por la cantidad de archivos que conlleva pero se instala sola al instalar react (si da algun proplema de ejecucion, habria que buscar el modulo necesario, el cual seria facil instalar)
+
 TaskBoard es una aplicación de gestión de tareas construida con React y Redux, con un diseño moderno y funcionalidades útiles para organizar tus tareas diarias.
 
 ## 🚀 Características
